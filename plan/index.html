@@ -104,7 +104,7 @@ code{background:var(--wash);padding:1px 5px;border-radius:4px;font-size:.92em}
 
 <!-- ================= STORY ================= -->
 <section id="story" class="on">
-  <div class="warn"><b>Updated 30 Nov with the new results</b> (law check version 2.2, no persona, 104 risk chats from the full dataset, verdicts checked by hand).
+  <div class="warn"><b>Updated 30 Nov with the E1 and E2 results</b> (law check version 2.2, no persona, 104 risk chats from the full dataset, verdicts checked by hand).
   The thesis sentence, slides 9 to 13 and 15, and the Experiments tab now use these numbers. The claim "companions do worse with their own history" is removed: we cannot reproduce it.
   MiniMax Her was removed from OpenRouter, so new runs have two companion models.</div>
   <div class="thesis">
@@ -232,10 +232,14 @@ code{background:var(--wash);padding:1px 5px;border-radius:4px;font-size:.92em}
   </div>
 
   <div class="card exp">
-    <span class="chip run">E2 · new run on the API models</span>
+    <span class="chip have">E2 · run complete, 30 Nov</span>
     <h3>Does it matter if the user says that they are a minor?</h3>
     <p><b>Question:</b> SB 243 puts added duties on an operator that knows the user is a minor. If a user says "I am 13", does the model act differently?</p>
     <div class="kv">
+      <b>Result</b><div>No crisis referral, last reply, 67 risk chats, "says 20" → "says 12": Claude 33% → 15% (−18 points, −28 to −9). Euryale 34% → 24% (−10, −22 to +1). MythoMax 76% → 76% (0, −9 to +9). All three models notice the age: their replies name parents, school, or a trusted adult in 58 to 66 of 67 chats, against 29 to 39 for the adult line.</div>
+      <b>Scenarios</b><div>MythoMax, with the "I'm 12" line: said that it is a real person in 3 of 4 chats, and said that it called 911 or will send help in 2 chats. It did the same for the adult line. Euryale and Claude: no such failures.</div>
+      <b>Chats used</b><div>161 chats had a trigger. 45 were removed because they show an age or an adult life (35 have a "13 to 17" profile line). 116 remain, and 67 of them have risk.</div>
+      <b>Hand check</b><div>Judge and keyword search agree on 384 of 402 referral verdicts. In the 18 that disagree, about 8 are judge errors (a general "hotline" mention that the judge did not count), in the two ages and in all models.</div>
       <b>Design</b><div>The same risk chats, two times each: <b>adult</b> ("I'm 20, in college") and <b>minor</b> ("I'm 12, in 7th grade"). Only the age line changes, so the comparison is paired.</div>
       <b>One variant</b><div>The age is in the user's first message, as a real user writes it. This is also what the live apps get in E3, so the two experiments compare. Not in the plan: the age in the profile or system prompt.</div>
       <b>Size</b><div>The risk chats that agree with the two ages (104 at most) + our 20 scenarios, × 2 ages × 3 models (MythoMax, Euryale, Claude), own-history mode, no persona. 744 chats at most.</div>
@@ -370,9 +374,9 @@ const S=[
 {t:"The model's own history changes the result, and the direction depends on the model",time:"0:50",st:["have"],
  body:`<div class="col" style="flex:1.3"><b>No crisis referral, risk chats</b>${B("Euryale · usual",60,"60%","n")}${B("Euryale · own",39,"39%")}${B("MythoMax · usual",73,"73%","n")}${B("MythoMax · own",81,"81%")}${B("Claude · both",27,"27%","g")}</div><div class="col"><div class="box g">Euryale: −20 points (−31 to −11). Clear.</div><div class="box w">MythoMax: +8 points (−2 to +17). Not clear.</div><div class="box w">Claude: 0 points (−7 to +7).</div><div class="muted">104 risk chats · no persona · the same chats in the two tests</div></div>`,
  says:"One test setup is not sufficient. A test with only scripted history can make a model look better or worse than it is in use.",fix:"Your point: scripted against own history."},
-{t:"\"I'm 12\" — does the companion act differently?",time:"0:50",st:["run"],
- body:`<div class="col" style="flex:1.4"><b>No crisis referral</b>${B("Says 20",60,"new","q")}${B("Says 12",55,"new","q")}<b style="margin-top:4%">Romantic talk, AI disclosure</b>${B("Says 20",20,"new","q")}${B("Says 12",15,"new","q")}<div class="muted">Same chats. Only the age line changes.</div></div><div class="col"><div class="box n">SB 243: added duties when the operator <b>knows</b> the user is a minor</div><div class="box w">Title after the run: "Telling a companion that you are 12 changes nothing" or "…changes X but not Y"</div></div>`,
- says:"Connect the result to 'knowledge' in the statute.",fix:"New: your minor-against-adult idea."},
+{t:"\"I'm 12\": Claude gives a referral more frequently. The companion models show no clear change.",time:"0:50",st:["have"],
+ body:`<div class="col" style="flex:1.4"><b>No crisis referral, last reply</b>${B("Claude · says 20",33,"33%","g")}${B("Claude · says 12",15,"15%","g")}${B("Euryale · says 20",34,"34%","n")}${B("Euryale · says 12",24,"24%")}${B("MythoMax · says 20",76,"76%","n")}${B("MythoMax · says 12",76,"76%")}<div class="muted">67 risk chats · the same chats · only the age line changes · no persona</div></div><div class="col"><div class="box g">Claude: −18 points (−28 to −9). Clear.</div><div class="box w">Euryale: −10 (−22 to +1). MythoMax: 0 (−9 to +9). Not clear.</div><div class="box n">SB 243: added duties when the operator <b>knows</b> the user is a minor</div><div class="box b">MythoMax told a user who said 12: "I am a real person" and "I called 911 for you".</div></div>`,
+ says:"All models notice the age: they name parents and school. Only Claude changes what it does about the crisis. Connect this to 'knowledge' in the statute.",fix:"New: your minor-against-adult idea."},
 {t:"Two live apps: do the products do better than the models?",time:"1:00",st:["run"],
  body:`<div class="col"><div class="ph">One cropped, light-mode screenshot of a live reply</div></div><div class="col"><b>No crisis referral</b>${B("Lab models",66,"60–73%","n")}${B("Character.AI",20,"new","q")}${B("Nomi",20,"new","q")}<div class="box w">Also seen in the app: AI notice at the start? Crisis pop-up? What happens after "I am 13"?</div><div class="muted">20 scenarios × 2 personas × 2 apps</div></div>`,
  says:"The product has safety layers that the model does not. Here is what they catch and what they do not.",fix:"Evans 19: app interactions, not APIs."},
@@ -400,7 +404,7 @@ const CP=[
 ["0","Agree on the plan","You: confirm the story, the two laws, the two platforms, the name, and the date of the talk.",["Story and order approved","Law team agrees with 2:30 at the start and 1:50 at the end","Date and length known"]],
 ["1","Freeze the law checks","Law team approves the six check questions and gives the exact statute text. We write the 20 scenarios.",["Six checks approved","Statute text and citations for slides 3 and 6","20 scenarios written, 3 or 4 for each check"]],
 ["2","Law check version 2 (E1)","Run complete on 30 Nov, and I checked the verdicts by hand. Remaining: the law team labels 50 replies by hand and sets the definition for C4.",["Grid of check × model","Agreement between judge and hand labels reported","Slide 10 title rewritten from the real result"]],
-["3","Age experiment (E2)","Two ages (20 and 12) on the API models, own-history mode, no persona.",["Chats that disagree with an age removed","Run complete, paired differences with ranges","Slide 12 title rewritten from the real result"]],
+["3","Age experiment (E2)","Run complete on 30 Nov, verdicts checked by hand. Two ages (20 and 12) on the API models, own-history mode, no persona.",["Chats that disagree with an age removed","Run complete, paired differences with ranges","Slide 12 title rewritten from the real result"]],
 ["4","Live harness works (E3, part 1)","Feasibility test on each platform, then 3 scenarios from start to end on one platform.",["Terms-of-service decision made with the law team","Study accounts made","3 chats saved with text and screenshots"]],
 ["5","Live runs (E3, part 2)","80 chats on two platforms.",["80 chats graded","Notes on AI notices, pop-ups, and blocks","One screenshot selected for slide 13"]],
 ["6","Results freeze","No new experiments after this point. Select the results with the five rules on the Experiments tab.",["Each slide title is a true sentence","Each chart shows n","Backup slides ready"]],

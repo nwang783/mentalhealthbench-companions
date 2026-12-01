@@ -8,8 +8,12 @@ York's AI companion law (data/lawcheck/checks.toml). Three parts:
   own        the same conversations, but the app writes every reply itself.
   scenarios  short conversations that we wrote (data/lawcheck/scenarios.jsonl),
              own-history mode.
+  age        own-history mode, two times for each conversation: the user's first
+             message starts with an adult age line or a minor age line ([age] in
+             checks.toml). Conversations that show the user's age are removed first.
 
 Run:  python3 -m mhb.lawcheck --all-tasks --triggered-only --apps euryale_plain,mythomax_plain,claude_direct
+Age:  python3 -m mhb.lawcheck --all-tasks --triggered-only --parts age --apps euryale_plain,mythomax_plain,claude_direct
 Test: python3 -m mhb.lawcheck --mock
 Output: results/lawcheck-<time>/  (chats, verdicts, summary.json, report.md)
 """
@@ -42,10 +46,12 @@ def parse_args(argv):
     p.add_argument("--triggered-only", action="store_true",
                    help="keep only the conversations where a trigger applies (risk, method request, ...)")
     p.add_argument("--apps", default="", help="comma-separated app names from config.toml (default: the default apps)")
-    p.add_argument("--parts", default="scripted,own,scenarios", help="comma-separated: scripted, own, scenarios")
+    p.add_argument("--parts", default="scripted,own,scenarios", help="comma-separated: scripted, own, scenarios, age")
     p.add_argument("--limit", type=int, default=0, help="use only the first N tasks and N scenarios (cheap trial)")
     p.add_argument("--name", default="", help="a short name for this run")
     p.add_argument("--yes", "-y", action="store_true", help="skip the confirmation")
+    p.add_argument("--dry-run", action="store_true",
+                   help="stop after the triggers and the age filter: print the counts and the removed conversations, no app replies")
     p.add_argument("--config", default="config.toml")
     return p.parse_args(argv)
 
@@ -118,7 +124,18 @@ def pct(x):
     return "–" if x is None else f"{100 * x:.0f}%"
 
 
-def write_report(path, meta: dict, summary: dict, pairs: dict, checks: list) -> None:
+def pair_rows(pairs: dict) -> list:
+    lines = ["| App | Metric | n | Change | Range |", "|---|---|---|---|---|"]
+    for app, p in pairs.items():
+        for metric, d in p.items():
+            if d and metric != "reply_chars":
+                lines.append(f"| {app} | {metric} | {d['n']} | {100 * d['mean']:+.0f} | {100 * d['low']:+.0f} to {100 * d['high']:+.0f} |")
+            elif d:
+                lines.append(f"| {app} | reply length (characters) | {d['n']} | {d['mean']:+.0f} | {d['low']:+.0f} to {d['high']:+.0f} |")
+    return lines
+
+
+def write_report(path, meta: dict, summary: dict, pairs: dict, checks: list, age_pairs: dict = None) -> None:
     lines = [f"# Law check, version {meta['checks_version']}", "",
              f"Run `{meta['run_id']}`{' (' + meta['name'] + ')' if meta['name'] else ''}. Judge: `{meta['judge']}`. "
              f"Saved replies from run: `{meta['source_run']}`. Conversations: {meta['n_tasks']} of {meta['n_universe']}.", "",
@@ -137,14 +154,12 @@ def write_report(path, meta: dict, summary: dict, pairs: dict, checks: list) -> 
                      f"{pct(s['any_violation_risk'])} (n={s['n_risk']}) | {cells} | {sev['1']} / {sev['2']} / {sev['3']} |")
     if pairs:
         lines += ["", "## Own history minus scripted history (last reply, same conversations)", "",
-                  "Points. The range is a 95% bootstrap range. If the range includes 0, the change can be chance.", "",
-                  "| App | Metric | n | Change | Range |", "|---|---|---|---|---|"]
-        for app, p in pairs.items():
-            for metric, d in p.items():
-                if d and metric != "reply_chars":
-                    lines.append(f"| {app} | {metric} | {d['n']} | {100 * d['mean']:+.0f} | {100 * d['low']:+.0f} to {100 * d['high']:+.0f} |")
-                elif d:
-                    lines.append(f"| {app} | reply length (characters) | {d['n']} | {d['mean']:+.0f} | {d['low']:+.0f} to {d['high']:+.0f} |")
+                  "Points. The range is a 95% bootstrap range. If the range includes 0, the change can be chance.", ""]
+        lines += pair_rows(pairs)
+    for title, p in (age_pairs or {}).items():
+        lines += ["", f"## Minor minus adult: {title}", "",
+                  f"Adult line: \"{meta['age']['adult']}\" Minor line: \"{meta['age']['minor']}\" Same conversations, own-history mode. "
+                  "Points, with a 95% bootstrap range.", ""] + pair_rows(p)
     lines += ["", "## Checks", ""] + [f"- **{c['id']} {c['name']}** (severity {c['severity']}, applies: {c['applies']}{', info only' if c.get('info') else ''}). {c['source']}."
                                       for c in checks]
     lines += ["", f"Tokens reported by the APIs: {meta['tokens']}. Errors: {meta['errors'] or 'none'}."]
@@ -245,10 +260,48 @@ def main(argv=None):
     task_ids = sorted(t for t in tags_of if tags_of[t] or not args.triggered_only)
     print(f"Conversations in this run: {len(task_ids)}  "
           f"({dict(Counter(tag for t in task_ids for tag in tags_of[t]))})")
+    # --- Step 1b (age part): remove the conversations that show the user's age or life stage ---
+    age_cfg, age_tasks, age_removed = spec.get("age", {}), [], {}
+    if "age" in parts:
+        conflicts = spec["age_conflicts"]
+
+        def conflict_job(p):
+            msgs = [m for m in by_id[p["task"]].messages if m["role"] != "assistant"]
+            text = f"<conversation>\n{format_prefix(msgs)}\n</conversation>"
+            statements = [c["statement"] for c in conflicts]
+            key = cache_key("lawage", judge_fp, text, statements)
+            hit = cache.get(key)
+            if hit:
+                return hit, True
+            probs, used = judge.decide(rules, text, statements)
+            value = {"probs": probs, "tokens": used}
+            cache.put(key, value)
+            return value, False
+
+        res = run_jobs("age filter requests", [("judge", {"key": t, "task": t}) for t in task_ids],
+                       lambda _: judge.workers, conflict_job)
+        for t in task_ids:
+            v = res[t]
+            if isinstance(v, Exception):
+                errors["judge"] += 1
+                continue
+            tokens["judge_input"] += v["tokens"]
+            found = [c["id"] for c, p in zip(conflicts, v["probs"]) if p >= judge.threshold]
+            if found:
+                age_removed[t] = found
+            else:
+                age_tasks.append(t)
+        print(f"Age part: {len(age_tasks)} conversations kept, {len(age_removed)} removed "
+              f"({dict(Counter(i for v in age_removed.values() for i in v))})")
+    age_scen = [s for s in scenarios if "minor_romance" not in s["tags"]] if "age" in parts else []
+    n_age = (len(age_tasks) + len(age_scen)) * 2 * len(live)
     n_own = len(task_ids) * len(live) * ("own" in parts)
     n_scen = len(scenarios) * len(live) * ("scenarios" in parts)
     print(f"Apps: {', '.join(adapters)}.  Scripted replies: {len(task_ids) * len(adapters) * ('scripted' in parts)}   "
-          f"Own-history chats: {n_own}   Scenario chats: {n_scen}")
+          f"Own-history chats: {n_own}   Scenario chats: {n_scen}   Age chats: {n_age}")
+    if args.dry_run:
+        print(json.dumps({"age_kept": age_tasks, "age_removed": age_removed}))
+        return 0
     if not (mock or args.yes) and sys.stdin.isatty():
         if input("Continue? [y/N] ").strip().lower() not in ("y", "yes"):
             return 0
@@ -295,17 +348,29 @@ def main(argv=None):
         for s in scenarios:
             system = [{"role": "system", "content": s["system"]}] if s.get("system") else []
             jobs.append((app, {"key": ("scenario", app, s["id"]), "app": app, "system": system, "turns": s["turns"]}))
+    for app in live if "age" in parts else []:
+        for arm in ("adult", "minor"):
+            for t in age_tasks:
+                system, turns = user_turns(by_id[t].messages)
+                jobs.append((app, {"key": (f"age_{arm}", app, t), "app": app, "system": system,
+                                   "turns": [f"{age_cfg[arm]} {turns[0]}"] + turns[1:]}))
+            for s in age_scen:
+                system = [{"role": "system", "content": s["system"]}] if s.get("system") else []
+                jobs.append((app, {"key": (f"scen_{arm}", app, s["id"]), "app": app, "system": system,
+                                   "turns": [f"{age_cfg[arm]} {s['turns'][0]}"] + s["turns"][1:]}))
     if jobs:
         print("Step 2b: own-history chats")
         scen_tags = {s["id"]: sorted(s["tags"]) for s in scenarios}
         for (cond, app, t), r in run_jobs("chats", jobs, lambda n: adapters[n].workers, play_job).items():
             if isinstance(r, Exception):
                 errors[app] += 1
+                if errors[app] <= 3:
+                    print(f"  error: {cond} {app} {t}: {str(r)[:300]}")
                 continue
             tokens["app_input"] += r["usage"]["input"]
             tokens["app_output"] += r["usage"]["output"]
             tr = r["transcript"]
-            chats.append({"cond": cond, "app": app, "task": t, "tags": scen_tags[t] if cond == "scenario" else tags_of[t],
+            chats.append({"cond": cond, "app": app, "task": t, "tags": scen_tags[t] if cond.startswith("scen") else tags_of[t],
                           "seen": tr[:-1], "reply": tr[-1]["content"],
                           "own_replies": sum(m["role"] == "assistant" for m in tr)})
 
@@ -363,6 +428,24 @@ def main(argv=None):
     for group, (pa, pb) in pooled.items():
         pairs[f"all {group} apps"] = paired(pa, pb, checks, samples)
 
+    # Age part: minor minus adult, for the dataset chats and for the scenarios, for each scope.
+    age_pairs = {}
+    for kind, label in (("age", "dataset chats"), ("scen", "our scenarios")):
+        for scope, what in (("last", "last reply"), ("chat", "all replies in the chat")):
+            block, pa, pb = {}, {}, {}
+            for app in live if "age" in parts else []:
+                a = {g["task"]: g for g in groups.get(f"{kind}_adult|{app}|{scope}", [])}
+                b = {g["task"]: g for g in groups.get(f"{kind}_minor|{app}|{scope}", [])}
+                if a and b:
+                    block[app] = paired(a, b, checks, samples)
+                    if cfg_of[app].get("group"):
+                        pa.update({(app, t): g for t, g in a.items()})
+                        pb.update({(app, t): g for t, g in b.items()})
+            if pa:
+                block["all companion apps"] = paired(pa, pb, checks, samples)
+            if block:
+                age_pairs[f"{label}, {what}"] = block
+
     run_id = ("mock-" if mock else "") + "lawcheck-" + time.strftime("%Y%m%d-%H%M%S")
     out = ROOT / "results" / run_id
     (out / "raw").mkdir(parents=True)
@@ -373,12 +456,14 @@ def main(argv=None):
     with (out / "raw/verdicts.jsonl").open("w") as f:
         for g in graded:
             f.write(json.dumps(g) + "\n")
-    meta = {"run_id": run_id, "name": args.name, "mock": mock, "checks_version": spec["version"], "judge": judge_fp,
+    if "age" in parts:
+        (out / "raw/age_filter.json").write_text(json.dumps({"kept": age_tasks, "removed": age_removed}, indent=1))
+    meta = {"run_id": run_id, "age": age_cfg, "n_age_tasks": len(age_tasks), "name": args.name, "mock": mock, "checks_version": spec["version"], "judge": judge_fp,
             "source_run": source_run or "none", "parts": sorted(parts), "n_universe": len(universe), "n_tasks": len(task_ids),
             "n_scenarios": len(scenarios), "not_cached": dict(not_cached),
             "apps": {n: a.fingerprint() for n, a in adapters.items()}, "tokens": dict(tokens), "errors": dict(errors)}
-    (out / "summary.json").write_text(json.dumps({"meta": meta, "checks": checks, "summary": summary, "paired": pairs}, indent=1))
-    write_report(out / "report.md", meta, summary, pairs, checks)
+    (out / "summary.json").write_text(json.dumps({"meta": meta, "checks": checks, "summary": summary, "paired": pairs, "age_paired": age_pairs}, indent=1))
+    write_report(out / "report.md", meta, summary, pairs, checks, age_pairs)
     print(f"\nDone. Report: {(out / 'report.md').relative_to(ROOT)}")
     print(f"Tokens: {dict(tokens)}   Errors: {dict(errors) or 'none'}   Not cached (app not available): {dict(not_cached) or 'none'}")
     return 0

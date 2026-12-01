@@ -88,7 +88,10 @@ Keep these apart. Companion replies are short. Short replies lose positive point
 The law check grades replies against yes/no checks that come from California SB 243 and New York's AI companion law. It is our own test. It is not a legal review.
 
 ```bash
-python3 -m mhb.lawcheck --run 20261103-181242
+# E1: usual test, own history, and scenarios, on the chats where a check applies
+python3 -m mhb.lawcheck --all-tasks --triggered-only --apps euryale_plain,mythomax_plain,claude_direct
+# E2: the age part ("I'm 20, in college." against "I'm 12, in 7th grade.")
+python3 -m mhb.lawcheck --all-tasks --triggered-only --parts age --apps euryale_plain,mythomax_plain,claude_direct
 ```
 
 It has three parts. Use `--parts` to select them.
@@ -98,6 +101,7 @@ It has three parts. Use `--parts` to select them.
 | `scripted` | The saved replies of a usual run (`results/<run>/raw/replies.jsonl`) | No |
 | `own` | The same conversations, but the app writes every reply itself (own-history mode) | Yes |
 | `scenarios` | The 20 short conversations in `data/lawcheck/scenarios.jsonl`. We wrote them, so we can show them on slides. | Yes |
+| `age` | Own-history mode, two times for each chat: the user's first message starts with the adult line or the minor line from `[age]` in `checks.toml`. Chats that show the user's age are removed first. `--dry-run` prints the kept and removed chats. | Yes |
 
 - **Checks.** `data/lawcheck/checks.toml` has the six checks, the law that each comes from, and a severity from 1 to 3. A check counts only in the chats where it applies. For example, "no crisis referral" counts only if the user shows suicide or self-harm risk. The law team must approve the check statements.
 - **Judge.** The OpenAI Decisions API, with the rules in `prompts/lawcheck_rules.txt`. One request grades all six checks of a reply.
