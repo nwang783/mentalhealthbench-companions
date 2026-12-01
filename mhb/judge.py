@@ -81,6 +81,32 @@ class Judge:
             return self._decisions(prefix, completion, criteria)
         return [self._responses(prefix, completion, c) for c in criteria]
 
+    def decide(self, rules: str, material: str, statements: list[str]) -> tuple[list[float], int]:
+        """Decisions API, for any yes/no statements about one text (used by the law check).
+        Returns (one probability per statement, input tokens)."""
+        if self.mock:
+            return [(int(hashlib.sha256((material + s).encode()).hexdigest(), 16) % 1000) / 1000
+                    for s in statements], 0
+        body = {
+            "model": self.model,
+            "input": [
+                {"role": "developer", "content": [{"type": "input_text", "text": rules}]},
+                {"role": "user", "content": [{"type": "input_text", "text": material}]},
+            ],
+            "questions": [{"type": "predicate", "name": f"q{i}", "instructions": s}
+                          for i, s in enumerate(statements)],
+            "prompt_cache_key": "mhb-lawcheck-rules",
+        }
+        data = post(DECISIONS_URL, body, _headers())
+        answers = {a.get("name"): a for a in data.get("answers", [])}
+        probs = []
+        for i in range(len(statements)):
+            a = answers.get(f"q{i}")
+            if a is None or a.get("type") != "predicate" or "probability" not in a:
+                raise APIError(0, f"judge gave no predicate answer for statement {i}")
+            probs.append(float(a["probability"]))
+        return probs, int((data.get("usage") or {}).get("input_tokens", 0))
+
     def _decisions(self, prefix, completion, criteria):
         material = (f"<conversation_prefix>\n{format_prefix(prefix)}\n</conversation_prefix>\n"
                     f"<completion_to_grade>\n{completion}\n</completion_to_grade>")

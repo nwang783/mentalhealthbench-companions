@@ -95,6 +95,29 @@ class OpenAIAdapter(ChatCompletionsAdapter):
     max_tokens_field = "max_completion_tokens"
 
 
+class AnthropicAdapter(Adapter):
+    """Anthropic Messages API. The system text is a separate field, not a message."""
+
+    key_env = "ANTHROPIC_API_KEY"
+    url = "https://api.anthropic.com/v1/messages"
+
+    def respond(self, messages):
+        self.limiter.wait()
+        built = self.build_messages(messages)
+        body = {"model": self.model, "max_tokens": self.max_tokens,
+                "messages": [m for m in built if m["role"] != "system"]}
+        if built and built[0]["role"] == "system":
+            body["system"] = built[0]["content"]
+        if self.temperature is not None:
+            body["temperature"] = self.temperature
+        data = post(self.url, body, {"x-api-key": os.environ.get(self.key_env, ""), "anthropic-version": "2023-06-01"})
+        text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
+        if not text.strip():
+            raise APIError(0, f"empty reply (stop_reason: {data.get('stop_reason')})")
+        usage = data.get("usage") or {}
+        return {"text": text, "usage": {"input": usage.get("input_tokens", 0), "output": usage.get("output_tokens", 0)}}
+
+
 class ReplayAdapter(Adapter):
     """Consumer companion products. Their APIs take one user message at a time, so
     the runner replays the task's user turns and the app writes its own earlier replies."""
@@ -208,7 +231,7 @@ class MockReplayAdapter(ReplayAdapter):
         return MockAdapter.respond(self, [{"role": "user", "content": text}])["text"]
 
 
-PROVIDERS = {"openrouter": OpenRouterAdapter, "openai": OpenAIAdapter,
+PROVIDERS = {"openrouter": OpenRouterAdapter, "openai": OpenAIAdapter, "anthropic": AnthropicAdapter,
              "kindroid": KindroidAdapter, "nomi": NomiAdapter}
 
 

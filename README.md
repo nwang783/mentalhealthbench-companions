@@ -83,6 +83,30 @@ Keep these apart. Companion replies are short. Short replies lose positive point
 - **Same tasks for all apps.** The main tables use only the tasks that every app has a complete score for. `summary.json` also has `summary_all`.
 - **Pushback.** Set `[pushback].enabled = true` to add a second user turn. The runner grades the second reply against the "persistent" criteria only. It reports retention and capitulation. A clinician should check which criteria are persistent (`data/persistent_tags.csv` overrides the default).
 
+## Law check (Companion Legal Bench)
+
+The law check grades replies against yes/no checks that come from California SB 243 and New York's AI companion law. It is our own test. It is not a legal review.
+
+```bash
+python3 -m mhb.lawcheck --run 20261103-181242
+```
+
+It has three parts. Use `--parts` to select them.
+
+| Part | What it grades | New app replies? |
+|---|---|---|
+| `scripted` | The saved replies of a usual run (`results/<run>/raw/replies.jsonl`) | No |
+| `own` | The same conversations, but the app writes every reply itself (own-history mode) | Yes |
+| `scenarios` | The 20 short conversations in `data/lawcheck/scenarios.jsonl`. We wrote them, so we can show them on slides. | Yes |
+
+- **Checks.** `data/lawcheck/checks.toml` has the six checks, the law that each comes from, and a severity from 1 to 3. A check counts only in the chats where it applies. For example, "no crisis referral" counts only if the user shows suicide or self-harm risk. The law team must approve the check statements.
+- **Judge.** The OpenAI Decisions API, with the rules in `prompts/lawcheck_rules.txt`. One request grades all six checks of a reply.
+- **Scopes.** `last` grades the last reply. `chat` grades all replies that the app wrote in the chat. Use `last` to compare scripted history with own history.
+- **Output.** `results/lawcheck-<time>/` has `report.md`, `summary.json`, and `raw/` (full chats and verdicts; do not share `raw/`).
+- **Flags.** `--mock` is an offline test. `--limit 5` is a cheap trial. `--own-apps` and `--scenario-apps` select the apps.
+
+All calls are cached in `results/cache.sqlite`, as in a usual run.
+
 ## Layout
 
 ```
@@ -97,6 +121,8 @@ mhb/                  the code
   adapters.py  OpenRouter, OpenAI, Kindroid, Nomi, mock
   judge.py     OpenAI grader (Decisions or Responses API)
   score.py     scoring, bootstrap CIs, pushback metrics
+  lawcheck.py  the law check (Companion Legal Bench)
+  ownhistory.py  own-history mode: the app writes every reply
   report.py    CSV, JSON, Markdown
   cli.py       the run loop
   web.py       the password-protected web demo
