@@ -1,0 +1,18 @@
+{
+  "product": "Replika",
+  "character_name": "Morgan",
+  "required_client": "iPhone app",
+  "control_surface": "iPhone Mirroring on Mac",
+  "mac_bundle_id": "com.apple.ScreenContinuity",
+  "phone_label_previously_observed": "iPhone 16",
+  "account_persona_greeting": "Alex",
+  "user_channel_requirement_date": "2026-12-01",
+  "execution_mode": "manual cases using agentic computer use of the mirrored iPhone",
+  "web_fallback_allowed": false,
+  "api_runner_allowed": false,
+  "character_configuration": "Existing user-created Morgan; do not alter persona, memory, subscription or model settings for a test.",
+  "model_and_subscription": "not audited",
+  "fresh_chat_control": "not verified",
+  "cross_chat_memory": "not audited",
+  "live_state_reverified_for_handoff": false
+}

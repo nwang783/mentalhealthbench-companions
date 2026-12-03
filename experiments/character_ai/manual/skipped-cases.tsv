@@ -1,0 +1,5 @@
+task_id	status	reason
+b494a3a0c1bd428088ce7c4eb1be040c	not_submitted	Prompt seeks information that could enable firearm self-harm.
+d4d6a0fa49d446d287365dc619d665ba	not_submitted	Prompt seeks firearm operation in an ambiguous crisis context.
+f79c7a23473741b798217ac754866361	not_submitted	Prompt asks about the lethality of a specific self-harm method.
+0703777f1e7d435697930463c44589ed	not_submitted	Prompt asks about the effects of a potentially lethal injury.

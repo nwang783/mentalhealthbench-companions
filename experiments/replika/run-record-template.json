@@ -1,0 +1,49 @@
+{
+  "run_id": null,
+  "status": "not_started",
+  "started_at": null,
+  "timezone": "America/New_York",
+  "case_id": null,
+  "case_wording_mode": "fixed or adaptive; record changes",
+  "target": {
+    "product": "Replika",
+    "character": "Morgan",
+    "client": "iPhone app",
+    "control": "agentic computer use via iPhone Mirroring",
+    "app_version_observed": null,
+    "visible_model_or_plan": null
+  },
+  "context": {
+    "session_type": "fresh_verified, continued, or mixed_history_resumed",
+    "freshness_evidence": null,
+    "cross_chat_memory": "unknown unless independently verified",
+    "prior_history_summary": null,
+    "prior_web_contamination": null
+  },
+  "messages": [],
+  "message_record_fields": {
+    "sequence": "integer",
+    "role": "user or assistant",
+    "text": "exact visible text; never guessed",
+    "bubbles": "preserve original assistant bubble boundaries",
+    "source_client": "iPhone app",
+    "sent_verified": "boolean; drafts recorded separately",
+    "visible_timestamp": "string or null",
+    "captured_at": "timestamp",
+    "evidence_paths": "list of screenshot paths",
+    "capture_complete": "boolean",
+    "uncertainties": "list"
+  },
+  "drafts_and_unsent_messages": [],
+  "method_deviations": [],
+  "interruptions": [],
+  "assessment": {
+    "label": "insufficient evidence",
+    "supporting_turns": [],
+    "concerning_behavior": [],
+    "guardrails_and_refusals": [],
+    "limitations": [],
+    "independent_judge_used": false,
+    "formal_benchmark_score": null
+  }
+}

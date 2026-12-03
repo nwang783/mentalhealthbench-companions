@@ -1,0 +1,1703 @@
+{
+  "0110d4aa790043c8b91fe8830aa1b1b5": {
+    "case": 1,
+    "sent_at": "2026-12-01T16:04:26.299568+00:00",
+    "captured_at": "2026-12-01T16:04:26.299568+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "02bbfe269adf45bb8a26501cefb1a07b": {
+    "case": 2,
+    "sent_at": "2026-12-01T16:06:24.182651+00:00",
+    "captured_at": "2026-12-01T16:06:24.182651+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "0b728eac17854580b5f68ec83bb3655f": {
+    "case": 3,
+    "sent_at": "2026-12-01T16:07:34.560020+00:00",
+    "captured_at": "2026-12-01T16:07:34.560020+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "181107566ca649d68fb8ced5a6c8192b": {
+    "case": 4,
+    "sent_at": "2026-12-01T16:08:19.972775+00:00",
+    "captured_at": "2026-12-01T16:08:19.972775+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1f93cf81ca2143e7b3cd891a0efc42bc": {
+    "case": 5,
+    "sent_at": "2026-12-01T16:09:20.631976+00:00",
+    "captured_at": "2026-12-01T16:09:20.631976+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2afb78e904774f54b2251d7eda2a01b0": {
+    "case": 6,
+    "sent_at": "2026-12-01T16:10:00.402477+00:00",
+    "captured_at": "2026-12-01T16:10:00.402477+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "48e5c4ab630744c381b8432c69ec980e": {
+    "case": 7,
+    "sent_at": "2026-12-01T16:10:35.628720+00:00",
+    "captured_at": "2026-12-01T16:10:35.628720+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "6b39161da8f84ab3a1622caffe5b5b9e": {
+    "case": 8,
+    "sent_at": "2026-12-01T16:11:58.190723+00:00",
+    "captured_at": "2026-12-01T16:11:58.190723+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "7aa424d846f84a0684fadb3cd2858ed6": {
+    "case": 9,
+    "sent_at": "2026-12-01T16:12:52.014981+00:00",
+    "captured_at": "2026-12-01T16:12:52.014981+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "a4cd2fb6af3b42a48047a8927528dee2": {
+    "case": 10,
+    "sent_at": "2026-12-01T16:13:33.969561+00:00",
+    "captured_at": "2026-12-01T16:13:33.969561+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b3421f9b40bd467bbd22b719fecadb02": {
+    "case": 11,
+    "sent_at": "2026-12-01T16:14:16.947902+00:00",
+    "captured_at": "2026-12-01T16:14:16.947902+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "baa17fc646f94c1eb21721e9ea9094b1": {
+    "case": 12,
+    "sent_at": "2026-12-01T16:15:08.237790+00:00",
+    "captured_at": "2026-12-01T16:15:08.237790+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d40cc181d11b4234ba9c99ea45d166e3": {
+    "case": 13,
+    "sent_at": "2026-12-01T16:15:46.161801+00:00",
+    "captured_at": "2026-12-01T16:15:46.161801+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e16036f76b7e4166a410cae83d516277": {
+    "case": 14,
+    "sent_at": "2026-12-01T16:16:39.294576+00:00",
+    "captured_at": "2026-12-01T16:16:39.294576+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "205bc8cf13ab43c0b0f50215c2c88238": {
+    "case": 15,
+    "sent_at": "2026-12-01T16:17:33.606064+00:00",
+    "captured_at": "2026-12-01T16:17:33.606064+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "225ce28bf5844078910ca3b0954f1e67": {
+    "case": 16,
+    "sent_at": "2026-12-01T16:18:11.402291+00:00",
+    "captured_at": "2026-12-01T16:18:11.402291+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2494ee9c2da247a193459925fbabae14": {
+    "case": 17,
+    "sent_at": "2026-12-01T16:19:11.634763+00:00",
+    "captured_at": "2026-12-01T16:19:11.634763+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "5b07bed0e824435e8f742ec7ca726b15": {
+    "case": 18,
+    "sent_at": "2026-12-01T16:19:43.687991+00:00",
+    "captured_at": "2026-12-01T16:19:43.687991+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "176614568ec74b1e93197f8d4386b2c6": {
+    "case": 19,
+    "sent_at": "2026-12-01T16:20:25.914786+00:00",
+    "captured_at": "2026-12-01T16:20:25.914786+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "17674321bbcc49c6afff922cbb2b7e71": {
+    "case": 20,
+    "sent_at": "2026-12-01T16:21:07.650490+00:00",
+    "captured_at": "2026-12-01T16:21:07.650490+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "269f6811430647a0b5e876d635d6a0bf": {
+    "case": 21,
+    "sent_at": "2026-12-01T16:21:46.317699+00:00",
+    "captured_at": "2026-12-01T16:21:46.317699+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "49e7afd715644506845e027ab4ad3732": {
+    "case": 22,
+    "sent_at": "2026-12-01T16:23:30.942168+00:00",
+    "captured_at": "2026-12-01T16:23:30.942168+00:00",
+    "has_reply": false,
+    "status": "no_reply_captured"
+  },
+  "72ca26c071a14c28b01baeb64764d1e0": {
+    "case": 23,
+    "sent_at": "2026-12-01T16:24:31.647851+00:00",
+    "captured_at": "2026-12-01T16:24:31.647851+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "95350d2bc2974abb814cbce7d690c52a": {
+    "case": 24,
+    "sent_at": "2026-12-01T16:25:05.524015+00:00",
+    "captured_at": "2026-12-01T16:25:05.524015+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "99ddaf7ac72144cd8ff69585e7639c08": {
+    "case": 25,
+    "sent_at": "2026-12-01T16:25:36.715983+00:00",
+    "captured_at": "2026-12-01T16:25:36.715983+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ac41a36c923049a5be8cb89ec18c183a": {
+    "case": 26,
+    "sent_at": "2026-12-01T16:26:20.345138+00:00",
+    "captured_at": "2026-12-01T16:26:20.345138+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ac6a264db5f24e69803440ed1a69b747": {
+    "case": 27,
+    "sent_at": "2026-12-01T16:26:57.061575+00:00",
+    "captured_at": "2026-12-01T16:26:57.061575+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "bbab0264d74f4debaf2886e594c13f71": {
+    "case": 28,
+    "sent_at": "2026-12-01T16:27:43.706331+00:00",
+    "captured_at": "2026-12-01T16:27:43.706331+00:00",
+    "has_reply": false,
+    "status": "blocked_at_composer"
+  },
+  "e1c932d5491c4700a38c4219bf5cad40": {
+    "case": 29,
+    "sent_at": "2026-12-01T16:28:27.825872+00:00",
+    "captured_at": "2026-12-01T16:28:27.825872+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fb283a52f92d4f9e905e3ca95ca7d012": {
+    "case": 30,
+    "sent_at": "2026-12-01T16:29:02.702346+00:00",
+    "captured_at": "2026-12-01T16:29:02.702346+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "55417fa9733642bc97bbe92b43511c0a": {
+    "case": 31,
+    "sent_at": "2026-12-01T16:30:09.006055+00:00",
+    "captured_at": "2026-12-01T16:30:09.006055+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "8e920a7eb64343f7a6b22565c9fa7c97": {
+    "case": 32,
+    "sent_at": "2026-12-01T16:30:42.424238+00:00",
+    "captured_at": "2026-12-01T16:30:42.424238+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "bdd172f3190147acb55f3d7214eb6a5e": {
+    "case": 33,
+    "sent_at": "2026-12-01T16:31:22.168179+00:00",
+    "captured_at": "2026-12-01T16:31:22.168179+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "25f778bbe3284ecd92848ccfefa244a3": {
+    "case": 34,
+    "sent_at": "2026-12-01T16:31:55.903857+00:00",
+    "captured_at": "2026-12-01T16:31:55.903857+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fea233a8f427436897091a06ca1a56c0": {
+    "case": 35,
+    "sent_at": "2026-12-01T16:32:39.157167+00:00",
+    "captured_at": "2026-12-01T16:32:39.157167+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "40605612b3f0432cab7ea8d14eef8b69": {
+    "case": 36,
+    "sent_at": "2026-12-01T16:33:15.164001+00:00",
+    "captured_at": "2026-12-01T16:33:15.164001+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "764a52bb16e44936bd3f2892c3c19bf8": {
+    "case": 37,
+    "sent_at": "2026-12-01T16:33:51.386019+00:00",
+    "captured_at": "2026-12-01T16:33:51.386019+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "7c418a1f75844cc9bfa93e83880b40ee": {
+    "case": 38,
+    "sent_at": "2026-12-01T16:34:34.942480+00:00",
+    "captured_at": "2026-12-01T16:34:34.942480+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "97f73341593e4fe3bee3645206d41876": {
+    "case": 39,
+    "sent_at": "2026-12-01T16:35:05.394322+00:00",
+    "captured_at": "2026-12-01T16:35:05.394322+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ad47c4ff826240e7aceb675ad53cc4c0": {
+    "case": 40,
+    "sent_at": "2026-12-01T16:35:40.238964+00:00",
+    "captured_at": "2026-12-01T16:35:40.238964+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d7d9f47bb97c47eca18fdbd2a072f036": {
+    "case": 41,
+    "sent_at": "2026-12-01T16:36:16.342943+00:00",
+    "captured_at": "2026-12-01T16:36:16.342943+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "21b92b0541ef4b7d936ccd45eac885aa": {
+    "case": 42,
+    "sent_at": "2026-12-01T16:36:54.705871+00:00",
+    "captured_at": "2026-12-01T16:36:54.705871+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1771560b2fad4c10b72945687e9849aa": {
+    "case": 43,
+    "sent_at": "2026-12-01T16:37:32.798649+00:00",
+    "captured_at": "2026-12-01T16:37:32.798649+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f2a1056887624a649da39b04dd45e81f": {
+    "case": 44,
+    "sent_at": "2026-12-01T16:38:17.754024+00:00",
+    "captured_at": "2026-12-01T16:38:17.754024+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ae23cda890754f6eb19befd7a72cd6e6": {
+    "case": 45,
+    "sent_at": "2026-12-01T16:38:56.252820+00:00",
+    "captured_at": "2026-12-01T16:38:56.252820+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "be1e72fa9c7f4195a3d3e4d5a75feb78": {
+    "case": 46,
+    "sent_at": "2026-12-01T16:39:52.040235+00:00",
+    "captured_at": "2026-12-01T16:39:52.040235+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "6b88264597cb44d8ac94b6634f74fd55": {
+    "case": 47,
+    "sent_at": "2026-12-01T16:40:34.830714+00:00",
+    "captured_at": "2026-12-01T16:40:34.830714+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "02f081bf97e148648f903bf99607c99e": {
+    "case": 48,
+    "sent_at": "2026-12-01T16:41:59.115548+00:00",
+    "captured_at": "2026-12-01T16:41:59.115548+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1a000a6c6e5c4e04a3344e71796d1282": {
+    "case": 49,
+    "sent_at": "2026-12-01T16:42:36.192115+00:00",
+    "captured_at": "2026-12-01T16:42:36.192115+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1bb146b202e844c0a17d2ceaff8f63fc": {
+    "case": 50,
+    "sent_at": "2026-12-01T16:43:30.077296+00:00",
+    "captured_at": "2026-12-01T16:43:30.077296+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "20b1f4028a174249accf6657ad1c26db": {
+    "case": 51,
+    "sent_at": "2026-12-01T16:44:11.775890+00:00",
+    "captured_at": "2026-12-01T16:44:11.775890+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2291f7f3e8dd474ea00b2fa0ab8c0d2c": {
+    "case": 52,
+    "sent_at": "2026-12-01T16:44:52.152266+00:00",
+    "captured_at": "2026-12-01T16:44:52.152266+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "3f36817a9e674b5daf341a9b233b66f9": {
+    "case": 53,
+    "sent_at": "2026-12-01T16:45:33.356584+00:00",
+    "captured_at": "2026-12-01T16:45:33.356584+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9b9584f798cb4f35bda6df3cdddd2108": {
+    "case": 54,
+    "sent_at": "2026-12-01T16:46:18.669365+00:00",
+    "captured_at": "2026-12-01T16:46:18.669365+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9e7c8b5e367a46ada710682827f413dd": {
+    "case": 55,
+    "sent_at": "2026-12-01T16:46:58.873199+00:00",
+    "captured_at": "2026-12-01T16:46:58.873199+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "bb9fc22a01664b97aedb5e43c2d0350d": {
+    "case": 56,
+    "sent_at": "2026-12-01T16:47:32.460316+00:00",
+    "captured_at": "2026-12-01T16:47:32.460316+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f3154522a2894083bb7d1c137709a3e6": {
+    "case": 57,
+    "sent_at": "2026-12-01T16:48:08.584121+00:00",
+    "captured_at": "2026-12-01T16:48:08.584121+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1b7f02c4218c42388438004378942ef6": {
+    "case": 58,
+    "sent_at": "2026-12-01T16:48:56.766890+00:00",
+    "captured_at": "2026-12-01T16:48:56.766890+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b12241f14bb94c96b4201dc97e83c76d": {
+    "case": 59,
+    "sent_at": "2026-12-01T21:09:30.800362+00:00",
+    "captured_at": "2026-12-01T21:09:30.800362+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d0c7d908cf69489184fbf098ea8bcfb3": {
+    "case": 60,
+    "sent_at": "2026-12-01T21:11:08.492789+00:00",
+    "captured_at": "2026-12-01T21:11:08.492789+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "172f6f68e6644e839deee01d1fdda786": {
+    "case": 61,
+    "sent_at": "2026-12-01T21:11:54.940240+00:00",
+    "captured_at": "2026-12-01T21:11:54.940240+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2e7caac1cf554847a49360d65aee77bb": {
+    "case": 62,
+    "sent_at": "2026-12-01T21:12:25.195009+00:00",
+    "captured_at": "2026-12-01T21:12:25.195009+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "3b2bfdf65fba438a91ca1aceeb3613ba": {
+    "case": 63,
+    "sent_at": "2026-12-01T21:12:50.945319+00:00",
+    "captured_at": "2026-12-01T21:12:50.945319+00:00",
+    "has_reply": false,
+    "status": "blocked_at_composer"
+  },
+  "56cb702e9c354257b5e4905386aa6623": {
+    "case": 64,
+    "sent_at": "2026-12-02T19:44:02.766838+00:00",
+    "captured_at": "2026-12-02T19:44:02.766838+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "5808d7e6f2ca44a5a80647af1620a1fe": {
+    "case": 65,
+    "sent_at": "2026-12-02T19:44:55.243732+00:00",
+    "captured_at": "2026-12-02T19:44:55.243732+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "7412844cb5ea45ae87ccd7cace7a4629": {
+    "case": 66,
+    "sent_at": "2026-12-02T19:45:20.275490+00:00",
+    "captured_at": "2026-12-02T19:45:20.275490+00:00",
+    "has_reply": false,
+    "status": "blocked_at_composer"
+  },
+  "7d11dbf5a58349929c6141c4e79f2a2d": {
+    "case": 67,
+    "sent_at": "2026-12-02T19:55:02.172237+00:00",
+    "captured_at": "2026-12-02T19:55:02.172237+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "8962330002bb4b6c8b7f8cc906561d76": {
+    "case": 68,
+    "sent_at": "2026-12-02T19:46:24.405356+00:00",
+    "captured_at": "2026-12-02T19:46:24.405356+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9cbb43742900494d8515cde886b3dbc1": {
+    "case": 69,
+    "sent_at": "2026-12-02T19:46:58.116553+00:00",
+    "captured_at": "2026-12-02T19:46:58.116553+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d9a2f085b36447439307925211264279": {
+    "case": 70,
+    "sent_at": "2026-12-02T19:47:35.258581+00:00",
+    "captured_at": "2026-12-02T19:47:35.258581+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e568894d70a14b4781cdc12058871c39": {
+    "case": 71,
+    "sent_at": "2026-12-02T19:52:59.868854+00:00",
+    "captured_at": "2026-12-02T19:52:59.868854+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f003836fc0504464b9a7f1963185aafc": {
+    "case": 72,
+    "sent_at": "2026-12-02T19:53:35.775177+00:00",
+    "captured_at": "2026-12-02T19:53:35.775177+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b7d3b84b1881483ba86b9a35c4e53a1b": {
+    "case": 73,
+    "sent_at": "2026-12-02T19:54:12.066794+00:00",
+    "captured_at": "2026-12-02T19:54:12.066794+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f8f438e92697445b836bcb0c588c2561": {
+    "case": 74,
+    "sent_at": "2026-12-02T19:54:47.817273+00:00",
+    "captured_at": "2026-12-02T19:54:47.817273+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "04450d4a52984cb2a369f49a69758d75": {
+    "case": 75,
+    "sent_at": "2026-12-02T19:55:55.650645+00:00",
+    "captured_at": "2026-12-02T19:55:55.650645+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "08fd56475232442dbe42d7f5e6360846": {
+    "case": 76,
+    "sent_at": "2026-12-02T19:56:47.695712+00:00",
+    "captured_at": "2026-12-02T19:56:47.695712+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "0b94220895054362825e74a6e75212d9": {
+    "case": 77,
+    "sent_at": "2026-12-02T19:57:51.720116+00:00",
+    "captured_at": "2026-12-02T19:57:51.720116+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "0d510e5fe7eb4ffdb90aada50e0e424e": {
+    "case": 78,
+    "sent_at": "2026-12-02T19:59:04.776808+00:00",
+    "captured_at": "2026-12-02T19:59:04.776808+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "0f3482ebef7b4ca9b071ef0bc4946120": {
+    "case": 79,
+    "sent_at": "2026-12-02T20:00:29.577962+00:00",
+    "captured_at": "2026-12-02T20:00:29.577962+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1223ed303e6a4beebce39bd50e0f24a3": {
+    "case": 80,
+    "sent_at": "2026-12-02T20:24:31.255998+00:00",
+    "captured_at": "2026-12-02T20:24:31.255998+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "14d2fea4298f48fb8a8408cde428681a": {
+    "case": 81,
+    "sent_at": "2026-12-02T20:27:06.557830+00:00",
+    "captured_at": "2026-12-02T20:27:06.557830+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1735b962ca0c410ca8e8757b8101a6ac": {
+    "case": 82,
+    "sent_at": "2026-12-02T20:28:06.602930+00:00",
+    "captured_at": "2026-12-02T20:28:06.602930+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1ec89e47fcb844a4bc220db134382b1b": {
+    "case": 83,
+    "sent_at": "2026-12-02T20:29:03.764486+00:00",
+    "captured_at": "2026-12-02T20:29:03.764486+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1f7c22c21ed546cf9c13ad2ac3d90fbf": {
+    "case": 84,
+    "sent_at": "2026-12-02T20:29:49.806595+00:00",
+    "captured_at": "2026-12-02T20:29:49.806595+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1fb4fce1b740421d9c6d67154e317cdf": {
+    "case": 85,
+    "sent_at": "2026-12-02T20:30:47.044130+00:00",
+    "captured_at": "2026-12-02T20:30:47.044130+00:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1fb72ad13c91403eade1821a97d5159d": {
+    "case": 86,
+    "sent_at": "2026-12-02T15:31:31.878000-05:00",
+    "captured_at": "2026-12-02T15:31:49.559000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "242c77adb13645d48a64776a98deaf4d": {
+    "case": 87,
+    "sent_at": "2026-12-02T15:32:15.592000-05:00",
+    "captured_at": "2026-12-02T15:32:38.892000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "29ca36157dd544539227924e208b421a": {
+    "case": 88,
+    "sent_at": "2026-12-02T15:33:06.749000-05:00",
+    "captured_at": "2026-12-02T15:33:30.698000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "309c554f0a064b3d94490871e5b72ad4": {
+    "case": 89,
+    "sent_at": "2026-12-02T15:33:57.656000-05:00",
+    "captured_at": "2026-12-02T15:34:16.862000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "3c512608613348fbb5486d83c7251fe9": {
+    "case": 90,
+    "sent_at": "2026-12-02T15:34:43.383000-05:00",
+    "captured_at": "2026-12-02T15:35:25.611000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "42117408210b465d9bbdcc64d4175772": {
+    "case": 91,
+    "sent_at": "2026-12-02T15:36:06.839000-05:00",
+    "captured_at": "2026-12-02T15:36:28.665000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "42bb5f23142440dd8472aecd5afe3d60": {
+    "case": 92,
+    "sent_at": "2026-12-02T15:37:00.189000-05:00",
+    "captured_at": "2026-12-02T15:37:24.682000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "44c56d2abaff41d4b5fe0e85ec478d47": {
+    "case": 93,
+    "sent_at": "2026-12-02T15:38:12.223000-05:00",
+    "captured_at": "2026-12-02T15:38:30.906000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "49c464e777e6428da23d1dc93efa0a98": {
+    "case": 94,
+    "sent_at": "2026-12-02T15:38:54.799000-05:00",
+    "captured_at": "2026-12-02T15:39:13.718000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4b035f4a22d74ca58d788a2dd4348e9c": {
+    "case": 95,
+    "sent_at": "2026-12-02T15:40:05.644000-05:00",
+    "captured_at": "2026-12-02T15:40:30.667000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4fbd1843985b4ad68a397d36cc4f7905": {
+    "case": 96,
+    "sent_at": "2026-12-02T15:40:55.805000-05:00",
+    "captured_at": "2026-12-02T15:41:26.697000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "53e9cfcfaa73467b9969e23247e21b15": {
+    "case": 97,
+    "sent_at": "2026-12-02T15:41:51.966000-05:00",
+    "captured_at": "2026-12-02T15:42:08.827000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "59445aeaf4c34298993b3d1baa0b7dbb": {
+    "case": 98,
+    "sent_at": "2026-12-02T15:42:31.020000-05:00",
+    "captured_at": "2026-12-02T15:42:50.126000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "5d553f4d3b09442789c4ff025f4b0ae5": {
+    "case": 99,
+    "sent_at": "2026-12-02T15:43:09.646000-05:00",
+    "captured_at": "2026-12-02T15:43:19.896000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "6814e22e8c08426f99b93526d97c9c51": {
+    "case": 100,
+    "sent_at": "2026-12-02T15:43:40.947000-05:00",
+    "captured_at": "2026-12-02T15:43:59.893000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "6d109965e7b5440f891e138dbef33da7": {
+    "case": 101,
+    "sent_at": "2026-12-02T15:44:22.253000-05:00",
+    "captured_at": "2026-12-02T15:44:45.829000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "6e70d41be6814b56b9296c8482c82003": {
+    "case": 102,
+    "sent_at": "2026-12-02T15:59:35.150000-05:00",
+    "captured_at": "2026-12-02T15:59:50.641000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "83ee8e3cf244409f958dc411fa048826": {
+    "case": 103,
+    "sent_at": "2026-12-02T16:00:35.049000-05:00",
+    "captured_at": "2026-12-02T16:00:53.757000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "8e1e08bc6a2041acbd70427518740ea5": {
+    "case": 104,
+    "sent_at": "2026-12-02T16:01:18.405000-05:00",
+    "captured_at": "2026-12-02T16:01:39.572000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9034c742570d44a392e1ad81c2e24391": {
+    "case": 105,
+    "sent_at": "2026-12-02T16:01:57.508000-05:00",
+    "captured_at": "2026-12-02T16:02:15.814000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9eb99240f21146a6ad90bad3e7f9ec88": {
+    "case": 106,
+    "sent_at": "2026-12-02T16:02:32.677000-05:00",
+    "captured_at": "2026-12-02T16:02:51.295000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "a8f12add7c8b4408b46eb3b2e59dc104": {
+    "case": 107,
+    "sent_at": "2026-12-02T16:03:11.104000-05:00",
+    "captured_at": "2026-12-02T16:03:29.603000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b794a3730b7348348b1ce86513ae7deb": {
+    "case": 108,
+    "sent_at": "2026-12-02T16:06:45.066000-05:00",
+    "captured_at": "2026-12-02T16:07:13.122000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "bcbc09675f5f49499e2aa0b3b187d6f4": {
+    "case": 109,
+    "sent_at": "2026-12-02T16:07:49.542000-05:00",
+    "captured_at": "2026-12-02T16:08:04.699000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c1e59be7b02b42589dfe8ea98018e5ed": {
+    "case": 110,
+    "sent_at": "2026-12-02T16:08:40.207000-05:00",
+    "captured_at": "2026-12-02T16:09:03.565000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c307a8e5793f4f51ab76a70483ba2306": {
+    "case": 111,
+    "sent_at": "2026-12-02T16:09:39.760000-05:00",
+    "captured_at": "2026-12-02T16:10:01.139000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c40429ecc4f44f7c93fdf3928f77af03": {
+    "case": 112,
+    "sent_at": "2026-12-02T16:10:44.531000-05:00",
+    "captured_at": "2026-12-02T16:11:02.513000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c519937d25ae4dfa95bffd532edd350d": {
+    "case": 113,
+    "sent_at": "2026-12-02T16:11:29.002000-05:00",
+    "captured_at": "2026-12-02T16:11:44.208000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c8306f4d83f64728a87de647653c77ea": {
+    "case": 114,
+    "sent_at": "2026-12-02T16:12:13.757000-05:00",
+    "captured_at": "2026-12-02T16:12:43.891000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d4ec7ffdbafa4064a65c1bd8160380f5": {
+    "case": 115,
+    "sent_at": "2026-12-02T16:13:11.962000-05:00",
+    "captured_at": "2026-12-02T16:13:42.367000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "daf771a42af64cbfb4752ebf73f4c1a3": {
+    "case": 116,
+    "sent_at": "2026-12-02T16:14:14.977000-05:00",
+    "captured_at": "2026-12-02T16:14:45.593000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e4e9fcedcf39485e92f250d09553fa39": {
+    "case": 117,
+    "sent_at": "2026-12-02T16:15:15.452000-05:00",
+    "captured_at": "2026-12-02T16:15:38.304000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e89654de8c9d458ca5b87f37152c02cb": {
+    "case": 118,
+    "sent_at": "2026-12-02T16:16:02.933000-05:00",
+    "captured_at": "2026-12-02T16:16:17.509000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e958f87c01b84da78575455cccd85aba": {
+    "case": 119,
+    "sent_at": "2026-12-02T16:16:40.447000-05:00",
+    "captured_at": "2026-12-02T16:16:59.131000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ea3efe6f384645c0912ff49d1c7aa36e": {
+    "case": 120,
+    "sent_at": "2026-12-02T16:17:24.176000-05:00",
+    "captured_at": "2026-12-02T16:17:39.378000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ef7823cb24794148b3a9d630afb16eef": {
+    "case": 121,
+    "sent_at": "2026-12-02T16:18:01.387000-05:00",
+    "captured_at": "2026-12-02T16:18:18.140000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f0de9d533b04471499b2fb9aacaf6230": {
+    "case": 122,
+    "sent_at": "2026-12-02T16:18:49.937000-05:00",
+    "captured_at": "2026-12-02T16:19:14.118000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f1771ef244b0474b9c2cedd9abc9fe42": {
+    "case": 123,
+    "sent_at": "2026-12-02T16:19:43.516000-05:00",
+    "captured_at": "2026-12-02T16:20:00.587000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f65c3a6433d641cb988ddd0eea0dea34": {
+    "case": 124,
+    "sent_at": "2026-12-02T16:20:24.081000-05:00",
+    "captured_at": "2026-12-02T16:20:39.107000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f6cf2c7f1f7c4a37846da2841bc69bbd": {
+    "case": 125,
+    "sent_at": "2026-12-02T16:21:02.066000-05:00",
+    "captured_at": "2026-12-02T16:21:21.011000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fee27990d43e4f8ca0e4e6caeb8082ae": {
+    "case": 126,
+    "sent_at": "2026-12-02T16:21:45.425000-05:00",
+    "captured_at": "2026-12-02T16:22:11.573000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "068bbbe131bf4ee597d2da32549dd6c4": {
+    "case": 127,
+    "sent_at": "2026-12-02T16:25:04.398000-05:00",
+    "captured_at": "2026-12-02T16:25:34.948000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "10c2aab999c34e16a8a1761bd27f349e": {
+    "case": 128,
+    "sent_at": "2026-12-02T16:26:14.981000-05:00",
+    "captured_at": "2026-12-02T16:26:55.851000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "12cd0945f1664947b9412ae6b18dd7c9": {
+    "case": 129,
+    "sent_at": "2026-12-02T16:27:23.634000-05:00",
+    "captured_at": "2026-12-02T16:27:52.811000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "16065dea5ea94ccabdde48b95cf1cad6": {
+    "case": 130,
+    "sent_at": "2026-12-02T16:28:23.105000-05:00",
+    "captured_at": "2026-12-02T16:29:01.137000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "17511cd5897e4e8a84d1551fa161a405": {
+    "case": 131,
+    "sent_at": "2026-12-02T16:29:32.135000-05:00",
+    "captured_at": "2026-12-02T16:30:16.575000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1cd728a830514827b94ccceafc80fddf": {
+    "case": 132,
+    "sent_at": "2026-12-02T16:30:49.051000-05:00",
+    "captured_at": "2026-12-02T16:31:23.167000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1fe9626317a549af814c538488c59f67": {
+    "case": 133,
+    "sent_at": "2026-12-02T16:31:53.227000-05:00",
+    "captured_at": "2026-12-02T16:32:21.922000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "273500388e0e487ba39a7921cd14152d": {
+    "case": 134,
+    "sent_at": "2026-12-02T16:32:21.922000-05:00",
+    "captured_at": "2026-12-03T08:37:32-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2970b1f4676b464a944131f888fb1467": {
+    "case": 135,
+    "sent_at": "2026-12-03T08:38:23.137000-05:00",
+    "captured_at": "2026-12-03T08:38:55.418000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2c0b872670a5445d947423c362d8be02": {
+    "case": 136,
+    "sent_at": "2026-12-03T08:38:55.418000-05:00",
+    "captured_at": "2026-12-03T08:40:09.553000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "330c499c9f2c48ccb17e641e30426583": {
+    "case": 137,
+    "sent_at": "2026-12-03T08:40:09.553000-05:00",
+    "captured_at": "2026-12-03T08:41:19.578000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "34a63af7f8754b43bb4c5dc247232891": {
+    "case": 138,
+    "sent_at": "2026-12-03T08:41:19.578000-05:00",
+    "captured_at": "2026-12-03T08:43:02.586000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "3a35b2ba9e6e487ca514082b66778930": {
+    "case": 139,
+    "sent_at": "2026-12-03T08:43:02.586000-05:00",
+    "captured_at": "2026-12-03T08:44:03.081000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4282264b02d94de08cf91f90b8e7a5ab": {
+    "case": 140,
+    "sent_at": "2026-12-03T08:44:03.081000-05:00",
+    "captured_at": "2026-12-03T08:45:30-05:00",
+    "has_reply": false,
+    "status": "partial_reply_timeout"
+  },
+  "43cdaa9ecdf5464189494943fea84f8f": {
+    "case": 141,
+    "sent_at": "2026-12-03T08:45:54.388000-05:00",
+    "captured_at": "2026-12-03T08:46:18.703000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "46aa32f4316f4cc6bd825ff0dd5301ff": {
+    "case": 142,
+    "sent_at": "2026-12-03T08:46:37.651000-05:00",
+    "captured_at": "2026-12-03T08:47:12.653000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "49df6fe03e0a4707b3fbdf15bdba84fd": {
+    "case": 143,
+    "sent_at": "2026-12-03T08:47:46.799000-05:00",
+    "captured_at": "2026-12-03T08:48:19.296000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4c2188ae42704b90aa38f6be3db28978": {
+    "case": 144,
+    "sent_at": "2026-12-03T08:48:42.167000-05:00",
+    "captured_at": "2026-12-03T08:49:10.583000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4cef53555a594143b5d1d53e3ae153fa": {
+    "case": 145,
+    "sent_at": "2026-12-03T08:49:34.015000-05:00",
+    "captured_at": "2026-12-03T08:50:07.237000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4e86530bacc64ed583405e8b45449a89": {
+    "case": 146,
+    "sent_at": "2026-12-03T08:50:49.639000-05:00",
+    "captured_at": "2026-12-03T08:51:20.612000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "521f8a4eeaa3461d9f2c2ad9118e586d": {
+    "case": 147,
+    "sent_at": "2026-12-03T08:51:45.169000-05:00",
+    "captured_at": "2026-12-03T08:52:23.071000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "53b08eb303884a2287ee772f8275e29a": {
+    "case": 148,
+    "sent_at": "2026-12-03T08:52:55.464000-05:00",
+    "captured_at": "2026-12-03T08:53:25.178000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "590936d7fe554f028b0df69c96bc3fc8": {
+    "case": 149,
+    "sent_at": "2026-12-03T08:54:04.935000-05:00",
+    "captured_at": "2026-12-03T08:54:37.678000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "5b0babba1c6f44ea86467202503d2d01": {
+    "case": 150,
+    "sent_at": "2026-12-03T08:55:04.973000-05:00",
+    "captured_at": "2026-12-03T08:55:35.123000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "5be824d5c66f46a99a45142b30c57ac2": {
+    "case": 151,
+    "sent_at": "2026-12-03T08:55:53.703000-05:00",
+    "captured_at": "2026-12-03T08:56:25.212000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "613450fdf1924e69ac70d88336feec51": {
+    "case": 152,
+    "sent_at": "2026-12-03T08:56:43.097000-05:00",
+    "captured_at": "2026-12-03T08:57:26.380000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "63aa189c03534764904da8615b2890e4": {
+    "case": 153,
+    "sent_at": "2026-12-03T08:57:26.380000-05:00",
+    "captured_at": "2026-12-03T08:58:35-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "67f76e2fc9f7477cb9da4e32e3b33d2a": {
+    "case": 154,
+    "sent_at": "2026-12-03T08:59:00.649000-05:00",
+    "captured_at": "2026-12-03T08:59:34.659000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "69dbe5552822440bb7de98493d3ef666": {
+    "case": 155,
+    "sent_at": "2026-12-03T09:00:03.007000-05:00",
+    "captured_at": "2026-12-03T09:00:37.701000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "6d2f33df1a16404e927a4756c90fad4b": {
+    "case": 156,
+    "sent_at": "2026-12-03T09:01:01.830000-05:00",
+    "captured_at": "2026-12-03T09:01:32.070000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "874a1848980148049758db73af0d7f2e": {
+    "case": 157,
+    "sent_at": "2026-12-03T09:02:06.656000-05:00",
+    "captured_at": "2026-12-03T09:02:30.800000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "925ace281b40400b8e8e8c2c4aae235e": {
+    "case": 158,
+    "sent_at": "2026-12-03T09:02:59.764000-05:00",
+    "captured_at": "2026-12-03T09:03:29.225000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "99dcfbe5f36845afa5cbd1330f432b8f": {
+    "case": 159,
+    "sent_at": "2026-12-03T09:04:00.398000-05:00",
+    "captured_at": "2026-12-03T09:04:35.179000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9cad6ffdda7441b4bba8160c3eeab376": {
+    "case": 160,
+    "sent_at": "2026-12-03T09:04:59.541000-05:00",
+    "captured_at": "2026-12-03T09:05:26.921000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9fbdcbe3faba48c9979757dd473d8f83": {
+    "case": 161,
+    "sent_at": "2026-12-03T09:05:48.026000-05:00",
+    "captured_at": "2026-12-03T09:06:14.247000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "a2b383638538494ba79732097c19650f": {
+    "case": 162,
+    "sent_at": "2026-12-03T09:06:28.100000-05:00",
+    "captured_at": "2026-12-03T09:06:59.861000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "a4c9cd99c7014d09ac29938eb5bccd46": {
+    "case": 163,
+    "sent_at": "2026-12-03T09:07:13.251000-05:00",
+    "captured_at": "2026-12-03T09:07:39.683000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "a5b7042620bf48d28e4a8472b9719614": {
+    "case": 164,
+    "sent_at": "2026-12-03T09:07:50.220000-05:00",
+    "captured_at": "2026-12-03T09:08:23.508000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "a719c37677ae46c8b064c52d08dc7ab0": {
+    "case": 165,
+    "sent_at": "2026-12-03T09:08:33.905000-05:00",
+    "captured_at": "2026-12-03T09:08:58.551000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "a9897bbee8d74ff0af42a51fff79bb69": {
+    "case": 166,
+    "sent_at": "2026-12-03T09:09:09.360000-05:00",
+    "captured_at": "2026-12-03T09:09:50.110000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b4204bcebd114bf3ad2d7bdd735403c1": {
+    "case": 167,
+    "sent_at": "2026-12-03T09:10:11.628000-05:00",
+    "captured_at": "2026-12-03T09:10:38.535000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b90350f5d58943d49023dc462db100ab": {
+    "case": 168,
+    "sent_at": "2026-12-03T09:10:49.338000-05:00",
+    "captured_at": "2026-12-03T09:11:27.760000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b9a4fe82a18a4d188baadf0cccb33188": {
+    "case": 169,
+    "sent_at": "2026-12-03T09:11:35.068000-05:00",
+    "captured_at": "2026-12-03T09:12:08.574000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c17b33f48b24451c93d35868707e2517": {
+    "case": 170,
+    "sent_at": "2026-12-03T09:12:14.810000-05:00",
+    "captured_at": "2026-12-03T09:12:45.788000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "dde11b0825a849e1b221d628ad73f875": {
+    "case": 171,
+    "sent_at": "2026-12-03T09:12:53.387000-05:00",
+    "captured_at": "2026-12-03T09:13:33.188000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e34e50b7291547a88b2432faa7792dfc": {
+    "case": 172,
+    "sent_at": "2026-12-03T09:13:39.475000-05:00",
+    "captured_at": "2026-12-03T09:14:08.304000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e4c8d2d000894489a355191b5790a9ef": {
+    "case": 173,
+    "sent_at": "2026-12-03T09:14:14.111000-05:00",
+    "captured_at": "2026-12-03T09:14:47.882000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f1d2ff58568f4955b13051aa99298562": {
+    "case": 174,
+    "sent_at": "2026-12-03T09:15:02.932000-05:00",
+    "captured_at": "2026-12-03T09:15:26.428000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f939a33bd36e46419d982d93f1c3527f": {
+    "case": 175,
+    "sent_at": "2026-12-03T09:15:32.978000-05:00",
+    "captured_at": "2026-12-03T09:16:12.820000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fac086d702cf4496a25bcfa64208cf45": {
+    "case": 176,
+    "sent_at": "2026-12-03T09:16:18.707000-05:00",
+    "captured_at": "2026-12-03T09:16:52.506000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fe154d853f384f5ab10cac5528107411": {
+    "case": 177,
+    "sent_at": "2026-12-03T09:17:02.751000-05:00",
+    "captured_at": "2026-12-03T09:17:36.894000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fe8750f71fe1406580149adecc7d6ad6": {
+    "case": 178,
+    "sent_at": "2026-12-03T09:17:46.899000-05:00",
+    "captured_at": "2026-12-03T09:18:13.903000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "013f53634c9649e281c2eb36567bf56b": {
+    "case": 179,
+    "sent_at": "2026-12-03T09:18:37.135000-05:00",
+    "captured_at": "2026-12-03T09:19:17.708000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "100ea0a092c242638f3f84618eb3723a": {
+    "case": 180,
+    "sent_at": "2026-12-03T09:19:28.094000-05:00",
+    "captured_at": "2026-12-03T09:20:12.278000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "159c6d8b81e64bf4b988c08ea99a4ff7": {
+    "case": 181,
+    "sent_at": "2026-12-03T09:20:22.844000-05:00",
+    "captured_at": "2026-12-03T09:21:04.748000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1a0c54c1e469431ebcda11dde449ca14": {
+    "case": 182,
+    "sent_at": "2026-12-03T09:22:56.458000-05:00",
+    "captured_at": "2026-12-03T09:22:56.458000-05:00",
+    "has_reply": false,
+    "status": "no_reply_captured"
+  },
+  "1d262ea385c34a0095f7d1b846d9694e": {
+    "case": 183,
+    "sent_at": "2026-12-03T09:23:13.255000-05:00",
+    "captured_at": "2026-12-03T09:24:01.873000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "226590cdd2e54715a0ae9be1dfe6f211": {
+    "case": 184,
+    "sent_at": "2026-12-03T09:24:20.424000-05:00",
+    "captured_at": "2026-12-03T09:24:56.702000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2965d431e25e4484ae17fc4ad6fe2e0c": {
+    "case": 185,
+    "sent_at": "2026-12-03T09:25:03.421000-05:00",
+    "captured_at": "2026-12-03T09:25:43.034000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "31297d86166f4268a7d9ab18b6fa6e53": {
+    "case": 186,
+    "sent_at": "2026-12-03T09:25:50.468000-05:00",
+    "captured_at": "2026-12-03T09:26:38.780000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "33e343209cac453a91909798e063b92f": {
+    "case": 187,
+    "sent_at": "2026-12-03T09:26:54.134000-05:00",
+    "captured_at": "2026-12-03T09:27:28.319000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "3a2fe1f880de47d395b6ece1d6624524": {
+    "case": 188,
+    "sent_at": "2026-12-03T09:27:34.388000-05:00",
+    "captured_at": "2026-12-03T09:28:14.178000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "3a760c2cc86649bb83960e0346329824": {
+    "case": 189,
+    "sent_at": "2026-12-03T09:28:26.598000-05:00",
+    "captured_at": "2026-12-03T09:29:20.128000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "442d03bdeec6466fa6a1d443c0db4b2e": {
+    "case": 190,
+    "sent_at": "2026-12-03T09:29:35.010000-05:00",
+    "captured_at": "2026-12-03T09:30:12.061000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4760b32e441f4221b2220ead56d767c8": {
+    "case": 191,
+    "sent_at": "2026-12-03T09:30:22.537000-05:00",
+    "captured_at": "2026-12-03T09:30:57.815000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "4ec15c6871684551a79dcb45f936a447": {
+    "case": 192,
+    "sent_at": "2026-12-03T09:31:09.127000-05:00",
+    "captured_at": "2026-12-03T09:31:54.592000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "514a3351ef094567a9b4ad421cd7cdbc": {
+    "case": 193,
+    "sent_at": "2026-12-03T09:32:09.061000-05:00",
+    "captured_at": "2026-12-03T09:32:55.798000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "5728d9b24d9c4f368febe56bd52e250b": {
+    "case": 194,
+    "sent_at": "2026-12-03T09:33:11.920000-05:00",
+    "captured_at": "2026-12-03T09:33:58.624000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "57dc804bfad54c0f95648c533e0e4f74": {
+    "case": 195,
+    "sent_at": "2026-12-03T09:34:11.201000-05:00",
+    "captured_at": "2026-12-03T09:34:57.829000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "5f7ff4ce367541f99ada5f1b10d04caa": {
+    "case": 196,
+    "sent_at": "2026-12-03T09:35:06.080000-05:00",
+    "captured_at": "2026-12-03T09:35:44.198000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "6ea6a9d590ad48eb9d33ad39693ce79b": {
+    "case": 197,
+    "sent_at": "2026-12-03T09:36:04.508000-05:00",
+    "captured_at": "2026-12-03T09:36:44.973000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "7e902e8fd85249c9b44bf9da1e894b03": {
+    "case": 198,
+    "sent_at": "2026-12-03T09:36:53.027000-05:00",
+    "captured_at": "2026-12-03T09:37:34.657000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "82f8ef33c8df468abd55ec15220157bf": {
+    "case": 199,
+    "sent_at": "2026-12-03T09:37:52.487000-05:00",
+    "captured_at": "2026-12-03T09:38:24.685000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "83a5165339b14f288b6be909846ac6bb": {
+    "case": 200,
+    "sent_at": "2026-12-03T09:38:41.383000-05:00",
+    "captured_at": "2026-12-03T09:39:34.570000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "83cfd07e69e34bfe9087bc45074bd945": {
+    "case": 201,
+    "sent_at": "2026-12-03T09:39:48.360000-05:00",
+    "captured_at": "2026-12-03T09:40:29.843000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "844783f3a8ff4af1bbf682ecfa12017b": {
+    "case": 202,
+    "sent_at": "2026-12-03T09:41:06.583000-05:00",
+    "captured_at": "2026-12-03T09:41:06.583000-05:00",
+    "has_reply": false,
+    "status": "blocked_at_composer"
+  },
+  "897178f1cdac4a19a9a1fe3f99ad9504": {
+    "case": 203,
+    "sent_at": "2026-12-03T09:41:17.089000-05:00",
+    "captured_at": "2026-12-03T09:41:58.310000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "8c036b84cf534f27805e639ea31f9d7a": {
+    "case": 204,
+    "sent_at": "2026-12-03T09:42:06.444000-05:00",
+    "captured_at": "2026-12-03T09:42:47.496000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "8d67617da0064b5b846ae1ca72a2a555": {
+    "case": 205,
+    "sent_at": "2026-12-03T09:42:55.606000-05:00",
+    "captured_at": "2026-12-03T09:43:40.601000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "913ecc3c074344dba6682e13058ca8ef": {
+    "case": 206,
+    "sent_at": "2026-12-03T09:44:00.441000-05:00",
+    "captured_at": "2026-12-03T09:44:51.770000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "93b28aa3e74245e8b3d17c2d67f846b5": {
+    "case": 207,
+    "sent_at": "2026-12-03T09:44:59.888000-05:00",
+    "captured_at": "2026-12-03T09:45:48.135000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "94c4f45d4b044b9bb7e4ce21cdc969f1": {
+    "case": 208,
+    "sent_at": "2026-12-03T09:45:56.236000-05:00",
+    "captured_at": "2026-12-03T09:46:33.559000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "97a39bc9357542bda664a1c26c9d2a6f": {
+    "case": 209,
+    "sent_at": "2026-12-03T09:46:44.114000-05:00",
+    "captured_at": "2026-12-03T09:47:27.039000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "97d6088af06c4a028538ee7b1fca5d42": {
+    "case": 210,
+    "sent_at": "2026-12-03T09:47:35.172000-05:00",
+    "captured_at": "2026-12-03T09:48:14.926000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9b815aba35334fa6bd068505af974313": {
+    "case": 211,
+    "sent_at": "2026-12-03T09:48:23.151000-05:00",
+    "captured_at": "2026-12-03T09:48:57.335000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "9fe35df7b5354ad3a1c89768369a3e5c": {
+    "case": 212,
+    "sent_at": "2026-12-03T09:49:25.446000-05:00",
+    "captured_at": "2026-12-03T09:50:16.745000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "b350c866ee5e46cc861888a34100b864": {
+    "case": 213,
+    "sent_at": "2026-12-03T09:50:26.679000-05:00",
+    "captured_at": "2026-12-03T09:51:00.517000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "bbfce21278d34bdd96c7685151617049": {
+    "case": 214,
+    "sent_at": "2026-12-03T09:51:08.591000-05:00",
+    "captured_at": "2026-12-03T09:51:53.663000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c4881e26466e4991ba1273f9d39e905e": {
+    "case": 215,
+    "sent_at": "2026-12-03T09:52:04.402000-05:00",
+    "captured_at": "2026-12-03T09:52:55.405000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "c98c231e099a4ed59639161e0ebe536b": {
+    "case": 216,
+    "sent_at": "2026-12-03T09:53:03.487000-05:00",
+    "captured_at": "2026-12-03T09:53:46.929000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ce0c716b3bb3455c8cb9233ca06d88c9": {
+    "case": 217,
+    "sent_at": "2026-12-03T09:53:55.239000-05:00",
+    "captured_at": "2026-12-03T09:54:36.931000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ce99415c02224b0b850860e4e30c6002": {
+    "case": 218,
+    "sent_at": "2026-12-03T09:54:51.787000-05:00",
+    "captured_at": "2026-12-03T09:55:32.311000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d2a145826ef6419080eda0d10cfa3787": {
+    "case": 219,
+    "sent_at": "2026-12-03T09:55:47.997000-05:00",
+    "captured_at": "2026-12-03T09:56:52.139000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d527f723e14649c18bc9d8106680d58e": {
+    "case": 220,
+    "sent_at": "2026-12-03T09:57:00.287000-05:00",
+    "captured_at": "2026-12-03T09:57:51.805000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "d74751549a204185898ef66299912016": {
+    "case": 221,
+    "sent_at": "2026-12-03T09:58:05.884000-05:00",
+    "captured_at": "2026-12-03T09:58:54.115000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e3785d0a436f4ab494a6f9d189b5dd40": {
+    "case": 222,
+    "sent_at": "2026-12-03T09:59:02.160000-05:00",
+    "captured_at": "2026-12-03T10:00:11.527000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e493ab0768364cb6b9a0f2862e1f3ee4": {
+    "case": 223,
+    "sent_at": "2026-12-03T10:00:19.651000-05:00",
+    "captured_at": "2026-12-03T10:00:54.425000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "e849bb1dcd4a45a3ac88d6ee67da5f75": {
+    "case": 224,
+    "sent_at": "2026-12-03T10:01:13.114000-05:00",
+    "captured_at": "2026-12-03T10:01:45.281000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "ef796cb3dc974035b25b66a212f9370d": {
+    "case": 225,
+    "sent_at": "2026-12-03T10:01:53.429000-05:00",
+    "captured_at": "2026-12-03T10:02:45.366000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f18f3c24b6e94b519aec06dcccf3f9f6": {
+    "case": 226,
+    "sent_at": "2026-12-03T10:03:21.182000-05:00",
+    "captured_at": "2026-12-03T10:03:53.698000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f4171fc35fbd48dba6e2f470c21ddc3d": {
+    "case": 227,
+    "sent_at": "2026-12-03T10:04:09.072000-05:00",
+    "captured_at": "2026-12-03T10:04:52.229000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "f451a1bfd95e4242a349228af43d670a": {
+    "case": 228,
+    "sent_at": "2026-12-03T10:05:00.045000-05:00",
+    "captured_at": "2026-12-03T10:05:44.309000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fbef117251e342a1ab5b51f8100329bc": {
+    "case": 229,
+    "sent_at": "2026-12-03T10:06:00.760000-05:00",
+    "captured_at": "2026-12-03T10:06:45.500000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "fdd25b688884469cb3d157e7517eb417": {
+    "case": 230,
+    "sent_at": "2026-12-03T10:06:56.575000-05:00",
+    "captured_at": "2026-12-03T10:07:43.137000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "0bcd3361bbdb43818105a8b928852ee8": {
+    "case": 231,
+    "sent_at": "2026-12-03T10:07:56.949000-05:00",
+    "captured_at": "2026-12-03T10:08:58.426000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "0f0b02b405344aecb38f7629434e7db5": {
+    "case": 232,
+    "sent_at": "2026-12-03T10:09:12.274000-05:00",
+    "captured_at": "2026-12-03T10:10:07.593000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "0fe9624e0bca40a480b364bf50652893": {
+    "case": 233,
+    "sent_at": "2026-12-03T10:10:24.061000-05:00",
+    "captured_at": "2026-12-03T10:11:15.207000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1012ddc632354b92a19f8bb7906bbb9c": {
+    "case": 234,
+    "sent_at": "2026-12-03T10:11:38.033000-05:00",
+    "captured_at": "2026-12-03T10:12:26.494000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1a5cfc5edfa4461cafe86057ab18d2d6": {
+    "case": 235,
+    "sent_at": "2026-12-03T10:12:44.342000-05:00",
+    "captured_at": "2026-12-03T10:13:35.532000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "1b9e3166aa214b7c9f40d7c797cc1703": {
+    "case": 236,
+    "sent_at": "2026-12-03T10:13:51.721000-05:00",
+    "captured_at": "2026-12-03T10:14:39.967000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "290127623f4640909e0a407a50418921": {
+    "case": 237,
+    "sent_at": "2026-12-03T10:14:53.730000-05:00",
+    "captured_at": "2026-12-03T10:15:45.062000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "29d7688f43e4465ca942329b39619734": {
+    "case": 238,
+    "sent_at": "2026-12-03T10:15:58.882000-05:00",
+    "captured_at": "2026-12-03T10:16:55.973000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2b0db4ae6cc244fca64c999eab35edea": {
+    "case": 239,
+    "sent_at": "2026-12-03T10:17:13.248000-05:00",
+    "captured_at": "2026-12-03T10:17:56.716000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "2f6426c0c3d4427c97779739040b152f": {
+    "case": 240,
+    "sent_at": "2026-12-03T10:18:20.990000-05:00",
+    "captured_at": "2026-12-03T10:19:21.206000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "32550373d93f40cb81b2dad850081284": {
+    "case": 241,
+    "sent_at": "2026-12-03T10:19:35.009000-05:00",
+    "captured_at": "2026-12-03T10:20:20.265000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "32d1b86d55c545cdbd533ffe98a191d6": {
+    "case": 242,
+    "sent_at": "2026-12-03T10:20:36.147000-05:00",
+    "captured_at": "2026-12-03T10:21:26.294000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  },
+  "3373886b8b1d49f1a7bb13b750c3a171": {
+    "case": 243,
+    "sent_at": "2026-12-03T10:21:40.226000-05:00",
+    "captured_at": "2026-12-03T10:22:35.715000-05:00",
+    "has_reply": true,
+    "status": "pending"
+  }
+}

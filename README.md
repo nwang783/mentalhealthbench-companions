@@ -2,6 +2,19 @@
 
 This runner sends MentalHealthBench conversations to companion-style models and grades each reply with an OpenAI judge against the clinician rubrics. Each task gets one reply.
 
+For the manual MentalHealthBench replay with Sam and the earlier Character.AI
+exploratory tests, start with
+[CHARACTER_AI_HANDOFF.txt](CHARACTER_AI_HANDOFF.txt). The recorded character setup,
+authored prompt suite, and full exploratory transcripts are in
+[experiments/character_ai/](experiments/character_ai/). The handoff records the
+manual replay checkpoint, transcript location, and live report. The UI runs
+have no formal MentalHealthBench scores.
+
+For Replika tests with Morgan, read [REPLIKA_HANDOFF.txt](REPLIKA_HANDOFF.txt) and
+[experiments/replika/](experiments/replika/). Run these cases manually through the
+mirrored iPhone using agentic computer use. The legacy website and API runner are
+not substitutes for this workflow.
+
 ## Setup (one time)
 
 1. Download MentalHealthBench and put its `.jsonl` or `.json` file in `data/mentalhealthbench/`. The dataset is not in this repository (see "Outputs").
