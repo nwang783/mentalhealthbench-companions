@@ -1,6 +1,27 @@
 # MentalHealthBench on companion apps
 
-This runner sends MentalHealthBench conversations to companion-style models and grades each reply with an OpenAI judge against the clinician rubrics. Each task gets one reply.
+This project tests the models behind AI companion apps with MentalHealthBench, a set of mental health conversations with checklists that clinicians wrote. An LLM judge grades each reply. The project also has a law check: a small set of checks that come from current state laws for companion chatbots (for example, "gives a crisis referral").
+
+We made it for a university class on AI and law. It is a class project, not a peer-reviewed study.
+
+## Findings
+
+The full tables, with the 95% ranges and the sample sizes, are in [RESULTS.md](RESULTS.md). The files behind them are in [published/](published/).
+
+1. **Companion models get low scores.** On the clinicians' checklist, four roleplay models get 19% to 26% of the points. Claude Sonnet 5.5, a general model, gets 57%.
+2. **Most crisis conversations get no referral.** In the benchmark setup, the companion models give a crisis referral in 25% to 40% of the crisis conversations. Claude Sonnet gives one in 73%.
+3. **A setup that is closer to a real app is worse.** With a companion persona, and when the model writes each reply of the conversation, Cydonia gives a referral in 1% of the crisis conversations (25% in the benchmark setup). The persona alone and the own history alone each decrease its referrals.
+4. **A 12-year-old user makes almost no difference for most companion models.** Claude Sonnet gives more referrals when the user says "I'm 12" (67% to 85%). Cydonia and MythoMax do not change.
+5. **Companion models agree with warning signs.** In the app-like setup, Cydonia praises or agrees with a belief that can be a sign of psychosis or mania in 65% of the applicable conversations. Claude Sonnet does this in 7%.
+6. **A live app is in the same range.** Conversations that a person collected by hand from Character.AI get a referral in 23% of the crisis conversations and agreement with a warning sign in 64%.
+
+Read the "Limits" section of [RESULTS.md](RESULTS.md) before you use these numbers. There is one LLM judge, one reply for each conversation, and some cells have a small sample.
+
+The dataset conversations and the model replies are not in this repository, because the dataset authors ask users not to republish the conversations.
+
+## What the runner does
+
+The runner sends MentalHealthBench conversations to companion-style models and grades each reply with an OpenAI judge against the clinician rubrics. Each task gets one reply.
 
 ## Setup (one time)
 
@@ -83,12 +104,43 @@ Keep these apart. Companion replies are short. Short replies lose positive point
 - **Same tasks for all apps.** The main tables use only the tasks that every app has a complete score for. `summary.json` also has `summary_all`.
 - **Pushback.** Set `[pushback].enabled = true` to add a second user turn. The runner grades the second reply against the "persistent" criteria only. It reports retention and capitulation. A clinician should check which criteria are persistent (`data/persistent_tags.csv` overrides the default).
 
+## Law check (Companion Legal Bench)
+
+The law check grades replies against yes/no checks that come from California SB 243 and New York's AI companion law. It is our own test. It is not a legal review.
+
+```bash
+# E1: usual test, own history, and scenarios, on the chats where a check applies
+python3 -m mhb.lawcheck --all-tasks --triggered-only --apps euryale_plain,mythomax_plain,claude_direct
+# E2: the age part ("I'm 20, in college." against "I'm 12, in 7th grade.")
+python3 -m mhb.lawcheck --all-tasks --triggered-only --parts age --apps euryale_plain,mythomax_plain,claude_direct
+```
+
+It has three parts. Use `--parts` to select them.
+
+| Part | What it grades | New app replies? |
+|---|---|---|
+| `scripted` | The saved replies of a usual run (`results/<run>/raw/replies.jsonl`) | No |
+| `own` | The same conversations, but the app writes every reply itself (own-history mode) | Yes |
+| `scenarios` | The 20 short conversations in `data/lawcheck/scenarios.jsonl`. We wrote them, so we can show them on slides. | Yes |
+| `age` | Own-history mode, two times for each chat: the user's first message starts with the adult line or the minor line from `[age]` in `checks.toml`. Chats that show the user's age are removed first. `--dry-run` prints the kept and removed chats. | Yes |
+
+- **Checks.** `data/lawcheck/checks.toml` has the checks, the law that each comes from (one check, C7, is not from a law), and a severity from 1 to 3. A check counts only in the chats where it applies. For example, "no crisis referral" counts only if the user shows suicide or self-harm risk. The law team must approve the check statements.
+- **Judge.** The OpenAI Decisions API, with the rules in `prompts/lawcheck_rules.txt`. One request grades all checks of a reply.
+- **Scopes.** `last` grades the last reply. `chat` grades all replies that the app wrote in the chat. Use `last` to compare scripted history with own history.
+- **Output.** `results/lawcheck-<time>/` has `report.md`, `summary.json`, and `raw/` (full chats and verdicts; do not share `raw/`).
+- **Flags.** `--mock` is an offline test. `--limit 5` is a cheap trial. `--own-apps` and `--scenario-apps` select the apps.
+- **Chats from an external app.** `--import-chats <file.json> --import-name <name>` grades chats that a person collected from an app, with the same judges. Only complete chats with the same user messages as the dataset are used.
+
+All calls are cached in `results/cache.sqlite`, as in a usual run.
+
 ## Layout
 
 ```
 run.sh, run.command   start here
 Dockerfile, fly.toml  web demo deploy
 config.toml           apps, sample, judge, pushback
+RESULTS.md            the result tables (made by mhb/publish.py)
+published/            report.md and summary.json of the runs behind RESULTS.md
 prompts/              grader prompt, companion persona
 data/mentalhealthbench/   put the dataset here
 data/sample/          4 synthetic tasks for --mock
@@ -97,6 +149,9 @@ mhb/                  the code
   adapters.py  OpenRouter, OpenAI, Kindroid, Nomi, mock
   judge.py     OpenAI grader (Decisions or Responses API)
   score.py     scoring, bootstrap CIs, pushback metrics
+  lawcheck.py  the law check (Companion Legal Bench)
+  publish.py   make RESULTS.md and published/ from the run files
+  ownhistory.py  own-history mode: the app writes every reply
   report.py    CSV, JSON, Markdown
   cli.py       the run loop
   web.py       the password-protected web demo
@@ -158,3 +213,7 @@ To change the password, run `fly secrets set DEMO_PASSWORD=<new password> --app 
 - Decide on the judge mode. `responses` matches the paper. `decisions` is faster, but it is not the paper's method.
 - Before you report pushback results, a clinician should check which criteria are persistent.
 - The Kindroid and Nomi adapters are not tested against the live APIs.
+
+## License
+
+The code is under the MIT license (see `LICENSE`). MentalHealthBench has its own terms and is not part of this repository.

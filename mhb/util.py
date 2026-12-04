@@ -87,7 +87,9 @@ class Cache:
 
     def __init__(self, path: Path):
         path.parent.mkdir(parents=True, exist_ok=True)
-        self._conn = sqlite3.connect(path, check_same_thread=False)
+        # timeout and WAL: two runs can use the same cache file at the same time.
+        self._conn = sqlite3.connect(path, timeout=120, check_same_thread=False)
+        self._conn.execute("PRAGMA journal_mode=WAL")
         self._conn.execute("CREATE TABLE IF NOT EXISTS kv (key TEXT PRIMARY KEY, value TEXT)")
         self._lock = threading.Lock()
 
