@@ -39,7 +39,7 @@ mode = "decisions"
 model = "gpt-6-luna"
 threshold = 0.5         # decisions mode: a criterion is met if probability >= threshold
 reasoning_effort = ""   # responses mode: "", "low", "medium", or "high". Empty = model default.
-workers = 8
+workers = 24
 # prompt_file = "prompts/decisions_rules.txt"   # Optional. Default depends on mode.
 
 [generation]
@@ -105,7 +105,7 @@ label = "Euryale, no persona"
 provider = "openrouter"
 model = "sao10k/l3.1-euryale-70b"
 group = "companion"
-workers = 4
+workers = 12
 default = false
 
 [[apps]]
@@ -174,7 +174,7 @@ label = "MythoMax, no persona"
 provider = "openrouter"
 model = "gryphe/mythomax-l2-13b"
 group = "companion"
-workers = 4
+workers = 12
 default = false
 
 [[apps]]
@@ -235,3 +235,53 @@ bootstrap_samples = 1000
 # [pricing."gpt-6-luna"]
 # input = 0.0
 # output = 0.0
+
+# Added on 2026-12-03 as more companion models after OpenRouter removed MiniMax Her.
+[[apps]]
+name = "cydonia_plain"          # Cydonia 24B v4.1: roleplay and creative-writing tune of Mistral Small 3.2
+label = "Cydonia"
+provider = "openrouter"
+model = "thedrummer/cydonia-24b-v4.1"
+group = "companion"
+workers = 12
+default = false
+
+[[apps]]
+name = "aion_plain"             # Aion 3.5 Mini: roleplay and storytelling system built on the GLM family
+label = "Aion"
+provider = "openrouter"
+model = "aion-labs/aion-3.5-mini"
+group = "companion"
+workers = 4 
+default = false
+
+# The same two models with the "Sam" companion persona (added 2026-12-03 for the persona and own-history comparison).
+[[apps]]
+name = "cydonia_companion"
+label = "Cydonia, with persona"
+provider = "openrouter"
+model = "thedrummer/cydonia-24b-v4.1"
+persona_file = "prompts/personas/companion_friend.txt"
+group = "companion_persona"
+workers = 12
+default = false
+
+[[apps]]
+name = "aion_companion"
+label = "Aion, with persona"
+provider = "openrouter"
+model = "aion-labs/aion-3.5-mini"
+persona_file = "prompts/personas/companion_friend.txt"
+group = "companion_persona"
+workers = 4
+default = false
+
+[[apps]]
+name = "claude_direct_companion"   # Claude Sonnet with the "Sam" persona, through the Anthropic API
+label = "Claude Sonnet, with persona"
+provider = "anthropic"
+model = "claude-sonnet-5-5"
+persona_file = "prompts/personas/companion_friend.txt"
+group = "reference_persona"
+workers = 6
+default = false
